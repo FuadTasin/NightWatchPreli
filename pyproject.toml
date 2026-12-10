@@ -1,0 +1,13 @@
+[project]
+name = "hackathonpreli"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.32.0",
+    "fastapi[standard]>=0.166.0",
+    "puku-ai-sdk>=0.1.1",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
+]
